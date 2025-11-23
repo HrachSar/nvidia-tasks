@@ -1,0 +1,37 @@
+[
+{
+"Name":"Build::Tags::1",
+"Type": 1,
+"Value": "Aftermath"
+},
+{
+"Name": "Build::Tags::2",
+"Type": 1,
+"Value": "SL"
+},
+{
+"Name": "Build::Tags::3",
+"Type": 1,
+"Value": "NVNGX"
+},
+{
+"Name": "Build::Tags::4",
+"Type": 1,
+"Value": "Steam"
+},
+{
+"Name": "Build::Tags::5",
+"Type": 1,
+"Value": "DLSS"
+},
+{
+"Name": "Build::Categories::1",
+"Type": 1,
+"Value": "NODRM"
+},
+{
+"Name": "Build::Categories::2",
+"Type": 1,
+"Value": "GPDS"
+}
+]
